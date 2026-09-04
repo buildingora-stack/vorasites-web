@@ -1,13 +1,6 @@
 import { motion, useReducedMotion } from "framer-motion";
-import HeroDrawing from "./HeroDrawing";
-import { BtnGhost, BtnPrimary, EASE, MicroLabel, Rule, scrollToId } from "./ui";
+import { BtnGhost, BtnPrimary, EASE, MicroLabel, scrollToId } from "./ui";
 
-const TITLE_BLOCK = [
-  { k: "Sheet", v: "A-001 / Index" },
-  { k: "Scale", v: "1 : 1" },
-  { k: "Rev", v: "2025.01" },
-  { k: "Practice", v: "Vorasites" },
-];
 
 export default function Hero() {
   const reduce = useReducedMotion();
@@ -42,8 +35,8 @@ export default function Hero() {
       <div className="relative md:pl-[var(--rail)]">
         <div className="shell">
           <div className="grid grid-cols-1 gap-x-10 lg:grid-cols-12">
-            {/* ---- left: type ---- */}
-            <div className="order-1 pb-14 pt-4 lg:col-span-7 lg:pb-28 lg:pt-24 xl:pt-32">
+            {/* ---- content ---- */}
+            <div className="order-1 pb-14 pt-4 lg:col-span-8 lg:col-start-3 lg:pb-28 lg:pt-24 xl:col-span-8 xl:col-start-3 xl:pt-32">
               <motion.div {...rise(0.1)}>
                 <MicroLabel>Vorasites — Digital for Architecture</MicroLabel>
               </motion.div>
@@ -89,38 +82,9 @@ export default function Hero() {
                 Geotechnical · Surveying · Hydraulic · BIM
               </motion.p>
             </div>
-
-            {/* ---- right: drawing ---- */}
-            <div className="relative order-2 lg:col-span-5">
-              <div className="relative -mr-5 h-[300px] text-ink sm:h-[400px] lg:absolute lg:inset-y-0 lg:right-[-6rem] lg:h-auto lg:min-h-[620px] xl:right-[-8rem]">
-                <HeroDrawing />
-              </div>
-            </div>
           </div>
         </div>
-
-        {/* ---- title block ---- */}
-        <div className="shell pb-0">
-          <Rule />
-          <dl className="grid grid-cols-2 md:grid-cols-4">
-            {TITLE_BLOCK.map((c, i) => (
-              <div
-                key={c.k}
-                className={`py-5 ${
-                  i > 0 ? "md:border-l md:border-rule md:pl-6" : ""
-                } ${i % 2 === 1 ? "border-l border-rule pl-5 md:pl-6" : ""} ${
-                  i < 2 ? "border-b border-rule md:border-b-0" : ""
-                }`}
-              >
-                <dt className="label-sm text-mute">{c.k}</dt>
-                <dd className="tnum mt-2 text-[0.8rem] font-semibold uppercase tracking-[0.12em] text-ink/80">
-                  {c.v}
-                </dd>
-              </div>
-            ))}
-          </dl>
         </div>
-      </div>
     </section>
   );
 }
