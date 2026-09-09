@@ -8,7 +8,7 @@ export default function System() {
   const current = SYSTEM[active];
 
   return (
-    <Section id="system" sheet="Sheet 03 — System" tone="ink">
+    <Section id="system" tone="ink">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-12 lg:grid-cols-12">
           <div className="lg:col-span-5 lg:pr-8">

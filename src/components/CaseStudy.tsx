@@ -8,7 +8,7 @@ export default function CaseStudy() {
   const tab = CASE_TABS[active];
 
   return (
-    <Section id="case-study" sheet="Sheet 07 — Case Study" className="border-b border-rule bg-paper-2">
+    <Section id="case-study" className="border-b border-rule bg-paper-2">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-8 lg:grid-cols-12">
           <div className="lg:col-span-7">

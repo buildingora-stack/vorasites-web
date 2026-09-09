@@ -3,7 +3,7 @@ import { ArrowRight, MicroLabel, Reveal, Rule, Section, scrollToId } from "./ui"
 
 export default function Services() {
   return (
-    <Section id="services" sheet="Sheet 04 — Services" className="border-b border-rule">
+    <Section id="services" className="border-b border-rule">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-6">

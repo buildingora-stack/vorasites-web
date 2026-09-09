@@ -3,7 +3,7 @@ import { MicroLabel, Reveal, Section, scrollToId } from "./ui";
 
 export default function CTA() {
   return (
-    <Section id="cta" sheet="Sheet 11 — Enquiry" tone="ink">
+    <Section id="cta" tone="ink">
       <div className="relative overflow-hidden">
         <img
           src="/images/facade.jpg"

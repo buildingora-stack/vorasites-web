@@ -6,7 +6,7 @@ export default function Problem() {
   const reduce = useReducedMotion();
 
   return (
-    <Section id="problem" sheet="Sheet 02 — Diagnosis" className="border-b border-rule">
+    <Section id="problem" className="border-b border-rule">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-14 lg:grid-cols-12">
           {/* headline column — left-weighted, asymmetric */}
@@ -82,14 +82,7 @@ export default function Problem() {
           aria-hidden="true"
           className="absolute inset-0 bg-gradient-to-t from-ink/55 via-ink/10 to-transparent"
         />
-        <div className="absolute inset-x-0 bottom-0">
-          <div className="shell pb-6">
-            <p className="label text-paper/75">
-              Fig. 02 — The standard your digital presence is measured against
-            </p>
-          </div>
-        </div>
-      </div>
+              </div>
     </Section>
   );
 }

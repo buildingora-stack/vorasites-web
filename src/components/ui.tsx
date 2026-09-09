@@ -85,14 +85,12 @@ export function MicroLabel({
 /* ------------------------------------------------------------------ */
 export function Section({
   id,
-  sheet,
   tone = "paper",
   className = "",
   children,
   ariaLabelledBy,
 }: {
   id: string;
-  sheet: string;
   tone?: "paper" | "ink";
   className?: string;
   children: ReactNode;
@@ -113,13 +111,6 @@ export function Section({
           dark ? "border-ruleink" : "border-rule"
         }`}
       >
-        <span
-          className={`label-sm absolute left-1/2 top-24 -translate-x-1/2 rotate-180 whitespace-nowrap [writing-mode:vertical-rl] ${
-            dark ? "text-muteink/80" : "text-mute/90"
-          }`}
-        >
-          {sheet}
-        </span>
         <span className="absolute bottom-8 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rotate-45 bg-accent" />
       </div>
       <div className="md:pl-[var(--rail)]">{children}</div>

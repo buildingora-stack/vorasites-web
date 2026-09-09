@@ -9,7 +9,7 @@ export default function Packages({
   selected: string;
 }) {
   return (
-    <Section id="packages" sheet="Sheet 10 — Packages" className="border-b border-rule">
+    <Section id="packages" className="border-b border-rule">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-6">

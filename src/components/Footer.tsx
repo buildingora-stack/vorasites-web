@@ -15,16 +15,6 @@ export default function Footer() {
   return (
     <footer className="relative bg-ink text-paper">
       <div className="md:pl-[var(--rail)]">
-        {/* annotation rail (continues the sheet) */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 left-0 hidden w-[var(--rail)] border-r border-ruleink md:block"
-        >
-          <span className="label-sm absolute left-1/2 top-24 -translate-x-1/2 rotate-180 whitespace-nowrap text-muteink/80 [writing-mode:vertical-rl]">
-            Sheet 13 — Colophon
-          </span>
-        </div>
-
         <div className="shell py-20 md:py-24">
           {/* big wordmark */}
           <div className="overflow-hidden">

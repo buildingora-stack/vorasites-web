@@ -3,7 +3,7 @@ import { MicroLabel, Reveal, Rule, Section } from "./ui";
 
 export default function Work() {
   return (
-    <Section id="work" sheet="Sheet 06 — Selected Work" className="border-b border-rule">
+    <Section id="work" className="border-b border-rule">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-8 lg:grid-cols-12">
           <div className="lg:col-span-6">
@@ -66,10 +66,6 @@ export default function Work() {
                       {/* concept badge */}
                       <span className="label-sm absolute left-0 top-0 bg-ink px-3.5 py-2 text-paper">
                         {w.type}
-                      </span>
-                      {/* sheet index */}
-                      <span className="label-sm tnum absolute bottom-4 left-4 text-paper/80">
-                        Fig. 06.{w.n}
                       </span>
                       {/* corner ticks on hover */}
                       <span

@@ -3,7 +3,7 @@ import { MicroLabel, Reveal, Section } from "./ui";
 
 export default function Process() {
   return (
-    <Section id="process" sheet="Sheet 09 — Process" tone="ink">
+    <Section id="process" tone="ink">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-6">

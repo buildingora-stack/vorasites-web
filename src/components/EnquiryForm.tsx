@@ -296,7 +296,7 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
   }, [data]);
 
   return (
-    <Section id="enquiry" sheet="Sheet 12 — Project Enquiry" className="border-b border-rule">
+    <Section id="enquiry" className="border-b border-rule">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div ref={topRef} className="scroll-mt-[var(--header-h)]" />
 
@@ -490,7 +490,7 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
                                 type="tel"
                                 value={data.phone}
                                 onChange={(v) => set("phone", v)}
-                                placeholder="+33 …"
+                                placeholder="+212 …"
                                 autoComplete="tel"
                               />
                             </Field>
@@ -568,7 +568,6 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
                                 id="location"
                                 value={data.location}
                                 onChange={(v) => set("location", v)}
-                                placeholder="Paris, France"
                                 required
                                 error={errors.location}
                                 autoComplete="address-level2"

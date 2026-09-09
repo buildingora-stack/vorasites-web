@@ -105,7 +105,7 @@ const PLATES = [PortfolioPlate, ShowcaseLayers, ImmersiveVolume];
 
 export default function Signature() {
   return (
-    <Section id="signature" sheet="Sheet 05 — Signature" tone="ink">
+    <Section id="signature" tone="ink">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-7">

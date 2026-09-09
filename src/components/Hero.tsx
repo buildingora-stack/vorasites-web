@@ -26,9 +26,6 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-y-0 left-0 hidden w-[var(--rail)] border-r border-rule md:block"
       >
-        <span className="label-sm absolute left-1/2 top-24 -translate-x-1/2 rotate-180 whitespace-nowrap text-mute/90 [writing-mode:vertical-rl]">
-          Sheet 01 — Index
-        </span>
         <span className="absolute bottom-8 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rotate-45 bg-accent" />
       </div>
 
@@ -76,10 +73,20 @@ export default function Hero() {
 
               <motion.p
                 {...rise(0.66)}
-                className="label mt-12 max-w-[52ch] leading-[1.9] text-mute"
+                className="label mt-12 max-w-[58ch] leading-[1.9] text-mute"
               >
-                Architecture · Civil · Structural · Electrical · Mechanical · Energy ·
-                Geotechnical · Surveying · Hydraulic · BIM
+                {["Architecture", "Civil & Structural", "MEP Engineering", "Energy", "Geotechnical", "Surveying", "Hydraulics", "BIM"].map((item, i) => (
+                  <motion.span
+                    key={item}
+                    initial={{ opacity: 0, y: 8 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: "-40px" }}
+                    transition={{ duration: 0.5, delay: 0.66 + i * 0.06, ease: EASE }}
+                  >
+                    {i > 0 && " · "}
+                    {item}
+                  </motion.span>
+                ))}
               </motion.p>
             </div>
           </div>

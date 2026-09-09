@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = ""; // Intentionally empty: add the firm's number to enable direct routing.
+export const WHATSAPP_NUMBER = "212672136244";
 
 export const WHATSAPP_MESSAGE =
   "Hello VORASITES — I'd like to discuss a digital project for our firm.";
@@ -10,7 +10,7 @@ export function whatsAppHref(message = WHATSAPP_MESSAGE) {
     : `https://api.whatsapp.com/send?text=${text}`;
 }
 
-export const CONTACT_EMAIL = "hello@vorasites.com";
+export const CONTACT_EMAIL = "vorasites@gmail.com";
 
 /* ------------------------------------------------------------------ */
 /*  Navigation                                                         */
