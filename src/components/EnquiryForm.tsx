@@ -182,6 +182,7 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
+  const [error, setError] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const topRef = useRef<HTMLDivElement>(null);
 
@@ -266,13 +267,43 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
     setErrors(e);
     if (Object.keys(e).length) return;
     setSending(true);
-    window.setTimeout(() => {
-      setSending(false);
-      setDone(true);
-      requestAnimationFrame(() =>
-        topRef.current?.scrollIntoView({ block: "start", behavior: "smooth" }),
-      );
-    }, 900);
+    setError(false);
+    fetch("https://hook.eu1.make.com/domp64xrya7au6l1ks4zr0hotpu1vphj", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        "Full Name": data.fullName,
+        "Work Email": data.email,
+        "Phone / WhatsApp": data.phone,
+        "Role": data.role,
+        "Firm Name": data.firmName,
+        "Current Website": data.website,
+        "Primary Discipline": data.discipline,
+        "Team Size": data.teamSize,
+        "City / Region": data.location,
+        "Interested In": data.services.join(", "),
+        "Package of Interest": data.pkg,
+        "Investment Band": data.budget,
+        "Ideal Start": data.timeline,
+        "Project Details": data.details,
+        "Primary Goal": data.goal,
+        "Anything Else": data.notes,
+        "Consent": data.consent,
+      }),
+    })
+      .then((res) => {
+        if (!res.ok) throw new Error("Request failed");
+        setDone(true);
+        requestAnimationFrame(() =>
+          topRef.current?.scrollIntoView({ block: "start", behavior: "smooth" }),
+        );
+      })
+      .catch(() => {
+        setError(true);
+      })
+      .finally(() => {
+        setSending(false);
+      });
   };
 
   const summary = useMemo(() => {
@@ -446,7 +477,7 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
                   </div>
 
                   {/* fields */}
-                  <div className="min-h-[26rem] pt-11">
+                  <div className={`pt-11 ${step === 0 ? "md:pb-2" : "min-h-[26rem]"}`}>
                     <AnimatePresence mode="wait">
                       <motion.div
                         key={step}
@@ -847,6 +878,11 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
                         )}
                       </button>
                     )}
+                    {error && (
+                      <p role="alert" className="label-sm mt-3 text-alert">
+                        Something went wrong. Please try again.
+                      </p>
+                    )}
                   </div>
 
                   <p className="label-sm mt-6 text-mute">
@@ -898,11 +934,6 @@ export default function EnquiryForm({ selectedPkg }: { selectedPkg: string }) {
                   Talk on WhatsApp
                 </a>
               </div>
-
-              <p className="label-sm mt-10 border-t border-rule pt-6 leading-[1.9] text-mute">
-                Technical note — this build is a front-end demonstration. Submissions are handled
-                on-device until the enquiry endpoint is connected.
-              </p>
             </aside>
           </Reveal>
         </div>
