@@ -15,6 +15,7 @@ import Packages from "./components/Packages";
 import CTA from "./components/CTA";
 import EnquiryForm from "./components/EnquiryForm";
 import WhatsAppFab from "./components/WhatsAppFab";
+import CursorFollower from "./components/CursorFollower";
 import Footer from "./components/Footer";
 
 export default function App() {
@@ -41,6 +42,7 @@ export default function App() {
         </main>
         <Footer />
         <WhatsAppFab />
+        <CursorFollower />
       </div>
     </MotionConfig>
   );

@@ -6,7 +6,7 @@ export default function Work() {
     <Section id="work" className="border-b border-rule">
       <div className="shell py-24 md:py-32 lg:py-40">
         <div className="grid grid-cols-1 gap-x-10 gap-y-8 lg:grid-cols-12">
-          <div className="lg:col-span-6">
+          <div className="lg:col-span-12">
             <Reveal>
               <MicroLabel>Selected Work</MicroLabel>
             </Reveal>
@@ -15,18 +15,6 @@ export default function Work() {
                 Directions we would build{" "}
                 <span className="serif-accent font-normal text-accent">for you</span>.
               </h2>
-            </Reveal>
-          </div>
-          <div className="lg:col-span-4 lg:col-start-9 lg:self-end">
-            <Reveal delay={0.12}>
-              <div className="border border-rule bg-paper-2 p-6">
-                <p className="label-sm text-accent">Notice</p>
-                <p className="mt-3 text-[0.875rem] leading-[1.7] text-ink/70">
-                  The projects below are <strong className="font-bold">concept studies</strong>{" "}
-                  produced to demonstrate direction, structure and craft. They are not client
-                  work, and no performance claims are attached to them.
-                </p>
-              </div>
             </Reveal>
           </div>
         </div>

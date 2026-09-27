@@ -165,11 +165,6 @@ export default function Footer() {
                 </li>
               </ul>
             </div>
-            <p className="mt-8 max-w-[80ch] text-[0.7rem] leading-[1.8] text-muteink/85">
-              This site is a front-end demonstration. All projects shown are concept studies, and
-              no client names, performance figures, awards or testimonials are published.
-              Enquiry submissions are handled on-device until an endpoint is connected.
-            </p>
           </div>
         </div>
       </div>

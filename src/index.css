@@ -39,6 +39,7 @@
   body {
     background-color: var(--color-paper);
     color: var(--color-ink);
+    cursor: none;
     font-family: var(--font-sans);
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
