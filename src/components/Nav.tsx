@@ -64,16 +64,17 @@ export default function Nav() {
             {/* Wordmark */}
             <button
               onClick={() => go("hero")}
-              className="group flex items-baseline gap-2.5"
-              aria-label="VORASITES — back to top"
+              className="group flex items-center gap-3"
+              aria-label="VORASITES — Home"
             >
+              <img
+                src="/logo-mark.svg"
+                alt="VORASITES logo"
+                className="h-5 w-auto text-ink sm:h-6"
+              />
               <span className="text-[0.95rem] font-extrabold uppercase tracking-[0.34em] text-ink transition-colors duration-300 group-hover:text-accent">
                 Vorasites
               </span>
-              <span
-                aria-hidden="true"
-                className="hidden h-1 w-1 rotate-45 bg-accent sm:block"
-              />
             </button>
 
             {/* Desktop nav */}
