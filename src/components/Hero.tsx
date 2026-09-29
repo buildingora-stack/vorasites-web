@@ -2,6 +2,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { BtnGhost, BtnPrimary, EASE, MicroLabel, scrollToId } from "./ui";
 import { ShaderBackground } from "./ui/willzoshader";
 import Tesseract from "./ui/tesseract";
+import { MagneticButton } from "./ui/MagneticButton";
 
 export default function Hero() {
   const reduce = useReducedMotion();
@@ -54,8 +55,12 @@ export default function Hero() {
             </motion.p>
 
             <motion.div {...rise(0.54)} className="mt-6 flex flex-wrap items-center gap-4">
-              <BtnPrimary onClick={() => scrollToId("enquiry")}>Start a Project</BtnPrimary>
-              <BtnGhost onClick={() => scrollToId("work")}>Explore Our Work</BtnGhost>
+              <MagneticButton distance={0.25}>
+                <BtnPrimary onClick={() => scrollToId("enquiry")}>Start a Project</BtnPrimary>
+              </MagneticButton>
+              <MagneticButton distance={0.25}>
+                <BtnGhost onClick={() => scrollToId("work")}>Explore Our Work</BtnGhost>
+              </MagneticButton>
             </motion.div>
 
             <motion.p

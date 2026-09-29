@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { NAV_LINKS, SPY_SECTIONS } from "../lib/content";
 import { EASE, scrollToId } from "./ui";
+import { MagneticButton } from "./ui/MagneticButton";
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -99,16 +100,18 @@ export default function Nav() {
             </nav>
 
             <div className="flex items-center gap-3">
-              <button
-                onClick={() => go("enquiry")}
-                className="group relative hidden overflow-hidden bg-ink px-6 py-3 text-[0.72rem] font-bold uppercase tracking-[0.16em] text-paper sm:inline-flex"
-              >
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-0 origin-left scale-x-0 bg-accent transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100"
-                />
-                <span className="relative z-10">Start a Project</span>
-              </button>
+              <MagneticButton distance={0.25}>
+                <button
+                  onClick={() => go("enquiry")}
+                  className="group relative hidden overflow-hidden bg-ink px-6 py-3 text-[0.72rem] font-bold uppercase tracking-[0.16em] text-paper sm:inline-flex"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="absolute inset-0 origin-left scale-x-0 bg-accent transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100"
+                  />
+                  <span className="relative z-10">Start a Project</span>
+                </button>
+              </MagneticButton>
 
               {/* Mobile toggle */}
               <button

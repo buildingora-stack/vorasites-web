@@ -1,5 +1,6 @@
 import { CONTACT_EMAIL, whatsAppHref } from "../lib/content";
 import { MicroLabel, Reveal, Section, scrollToId } from "./ui";
+import { MagneticButton } from "./ui/MagneticButton";
 
 export default function CTA() {
   return (
@@ -41,34 +42,38 @@ export default function CTA() {
 
               <Reveal delay={0.2}>
                 <div className="mt-12 flex flex-wrap items-center gap-4">
-                  <button
-                    onClick={() => scrollToId("enquiry")}
-                    className="group relative inline-flex items-center gap-3 overflow-hidden bg-paper px-8 py-4 text-[0.78rem] font-bold uppercase tracking-[0.16em] text-ink"
-                  >
-                    <span
-                      aria-hidden="true"
-                      className="absolute inset-0 origin-left scale-x-0 bg-accent2 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100"
-                    />
-                    <span className="relative z-10 transition-colors duration-300 group-hover:text-ink">
-                      Start Your Project
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className="relative z-10 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1.5"
+                  <MagneticButton distance={0.25}>
+                    <button
+                      onClick={() => scrollToId("enquiry")}
+                      className="group relative inline-flex items-center gap-3 overflow-hidden bg-paper px-8 py-4 text-[0.78rem] font-bold uppercase tracking-[0.16em] text-ink"
                     >
-                      →
-                    </span>
-                  </button>
+                      <span
+                        aria-hidden="true"
+                        className="absolute inset-0 origin-left scale-x-0 bg-accent2 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100"
+                      />
+                      <span className="relative z-10 transition-colors duration-300 group-hover:text-ink">
+                        Start Your Project
+                      </span>
+                      <span
+                        aria-hidden="true"
+                        className="relative z-10 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1.5"
+                      >
+                        →
+                      </span>
+                    </button>
+                  </MagneticButton>
 
-                  <a
-                    href={whatsAppHref()}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group inline-flex items-center gap-3 border border-paper/35 px-8 py-4 text-[0.78rem] font-bold uppercase tracking-[0.16em] text-paper transition-colors duration-300 hover:bg-paper hover:text-ink"
-                  >
-                    <WhatsAppGlyph className="h-4 w-4" />
-                    Talk on WhatsApp
-                  </a>
+                  <MagneticButton distance={0.25}>
+                    <a
+                      href={whatsAppHref()}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-3 border border-paper/35 px-8 py-4 text-[0.78rem] font-bold uppercase tracking-[0.16em] text-paper transition-colors duration-300 hover:bg-paper hover:text-ink"
+                    >
+                      <WhatsAppGlyph className="h-4 w-4" />
+                      Talk on WhatsApp
+                    </a>
+                  </MagneticButton>
                 </div>
               </Reveal>
             </div>

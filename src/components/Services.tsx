@@ -1,5 +1,6 @@
 import { SERVICES } from "../lib/content";
 import { ArrowRight, MicroLabel, Reveal, Rule, Section, scrollToId } from "./ui";
+import { MagneticButton } from "./ui/MagneticButton";
 
 export default function Services() {
   return (
@@ -49,6 +50,7 @@ export default function Services() {
                     <p className="mt-4 max-w-[42ch] text-[0.9375rem] leading-[1.75] text-ink/62">
                       {s.body}
                     </p>
+                    <MagneticButton distance={0.2}>
                     <button
                       onClick={() => scrollToId("enquiry")}
                       className="mt-7 inline-flex items-center gap-3 text-[0.72rem] font-bold uppercase tracking-[0.18em] text-ink/70 transition-colors duration-300 hover:text-accent"
@@ -56,6 +58,7 @@ export default function Services() {
                       Discuss this service
                       <ArrowRight className="transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1.5" />
                     </button>
+                  </MagneticButton>
                   </div>
 
                   <div className="lg:col-span-3 lg:col-start-10">

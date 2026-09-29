@@ -1,5 +1,6 @@
 import { PACKAGES } from "../lib/content";
 import { MicroLabel, Reveal, Rule, Section, scrollToId } from "./ui";
+import { MagneticButton } from "./ui/MagneticButton";
 
 export default function Packages({
   onSelect,
@@ -115,22 +116,24 @@ export default function Packages({
                       ))}
                     </ul>
 
-                    <button
-                      onClick={() => {
-                        onSelect(p.id);
-                        scrollToId("enquiry");
-                      }}
-                      className={`mt-8 flex w-full items-center justify-between gap-3 border px-5 py-3.5 text-[0.72rem] font-bold uppercase tracking-[0.16em] transition-colors duration-300 ${
-                        p.featured
-                          ? "border-paper/40 text-paper hover:bg-paper hover:text-ink"
-                          : isSel
-                            ? "border-accent bg-accent text-paper"
-                            : "border-ink/25 text-ink hover:bg-ink hover:text-paper"
-                      }`}
-                    >
-                      {isSel ? "Selected" : "Enquire"}
-                      <span aria-hidden="true">→</span>
-                    </button>
+                    <MagneticButton distance={0.2} fullWidth>
+                      <button
+                        onClick={() => {
+                          onSelect(p.id);
+                          scrollToId("enquiry");
+                        }}
+                        className={`mt-8 flex w-full items-center justify-between gap-3 border px-5 py-3.5 text-[0.72rem] font-bold uppercase tracking-[0.16em] transition-colors duration-300 ${
+                          p.featured
+                            ? "border-paper/40 text-paper hover:bg-paper hover:text-ink"
+                            : isSel
+                              ? "border-accent bg-accent text-paper"
+                              : "border-ink/25 text-ink hover:bg-ink hover:text-paper"
+                        }`}
+                      >
+                        {isSel ? "Selected" : "Enquire"}
+                        <span aria-hidden="true">→</span>
+                      </button>
+                    </MagneticButton>
                   </article>
                 </Reveal>
               );
