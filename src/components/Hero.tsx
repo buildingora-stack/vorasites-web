@@ -22,14 +22,14 @@ export default function Hero() {
       <div className="shell relative py-8 md:py-10 lg:py-12">
         <div className="grid grid-cols-1 gap-x-10 lg:grid-cols-12">
           <div className="lg:col-span-7 lg:col-start-1">
-            <motion.div {...rise(0.1)} className="mt-8 md:mt-10">
+            <motion.div {...rise(0.1)} className="mt-12 md:mt-10">
               <MicroLabel>Vorasites — Digital for Architecture</MicroLabel>
             </motion.div>
 
               <motion.h1
               id="hero-title"
               {...rise(0.2)}
-              className="display mt-6 max-w-[28ch] text-[clamp(2rem,5vw,3.6rem)] leading-[1.1]"
+              className="display mt-6 max-w-[28ch] text-[clamp(2.25rem,6.5vw,3.6rem)] leading-[1.15] md:mt-8 md:text-[clamp(2.5rem,5vw,3.6rem)]"
             >
               Digital experiences built for firms that build{" "}
               <span className="serif-accent font-normal tracking-[-0.015em] text-accent">
@@ -48,7 +48,7 @@ export default function Hero() {
 
             <motion.p
               {...rise(0.42)}
-              className="mt-5 max-w-[46ch] text-[1rem] leading-[1.6] text-ink/72 md:text-[1.0625rem]"
+              className="mt-6 max-w-[46ch] text-[1rem] leading-[1.6] text-ink/72 md:mt-5 md:text-[1.0625rem]"
             >
               Premium websites, search visibility and lead systems designed specifically for
               architects and engineering firms.
@@ -65,7 +65,7 @@ export default function Hero() {
 
             <motion.p
               {...rise(0.66)}
-              className="label mt-5 max-w-[58ch] leading-[1.35] tracking-[0.22em] text-mute text-[0.72rem] uppercase"
+              className="label mt-6 flex flex-wrap gap-x-1.5 gap-y-1.5 max-w-[58ch] pr-28 leading-[1.35] tracking-[0.22em] text-mute text-[0.72rem] uppercase md:pr-0 md:mt-5"
             >
               {["Architecture", "Civil & Structural", "MEP Engineering", "Energy", "Geotechnical", "Surveying", "Hydraulics", "BIM"].map((item, i) => (
                 <motion.span

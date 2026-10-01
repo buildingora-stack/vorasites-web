@@ -12,7 +12,7 @@ export default function AudienceBar() {
         {run.map((item, i) => (
           <span
             key={`${item}-${i}`}
-            className="flex shrink-0 items-center gap-8 whitespace-nowrap px-8 py-5"
+            className="flex shrink-0 items-center gap-8 whitespace-nowrap px-8 py-5 md:py-5"
           >
             <span className="text-[0.82rem] font-semibold uppercase tracking-[0.22em] text-ink/65">
               {item}

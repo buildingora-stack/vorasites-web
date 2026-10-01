@@ -15,26 +15,26 @@ export default function Footer() {
   return (
     <footer className="relative bg-ink text-paper">
       <div className="md:pl-[var(--rail)]">
-        <div className="shell py-20 md:py-24">
+        <div className="shell py-10 pb-28 md:py-24 md:pb-24">
           {/* big wordmark */}
           <div className="overflow-hidden">
             <p
               aria-hidden="true"
-              className="select-none whitespace-nowrap text-[clamp(3rem,13.5vw,13rem)] font-extrabold uppercase leading-[0.82] tracking-[-0.05em] text-paper/95"
+              className="select-none whitespace-nowrap text-[clamp(1.25rem,6.5vw,2.25rem)] font-extrabold uppercase leading-[0.82] tracking-[-0.05em] text-paper/95 md:text-[clamp(3rem,13.5vw,13rem)]"
             >
               Vorasites
             </p>
           </div>
 
-          <div className="mt-4">
+          <div className="mt-2 md:mt-4">
             <Rule className="bg-ruleink" />
           </div>
 
-          <div className="mt-14 grid grid-cols-2 gap-x-8 gap-y-12 md:grid-cols-4 lg:grid-cols-12">
+          <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-6 md:mt-14 md:gap-x-8 md:gap-y-12 md:grid-cols-4 lg:grid-cols-12">
             {/* sitemap */}
             <nav aria-label="Footer" className="col-span-2 md:col-span-1 lg:col-span-3">
               <MicroLabel tone="paper">Sitemap</MicroLabel>
-              <ul className="mt-6 space-y-3.5">
+              <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-1.5 md:mt-6 md:grid-cols-1 md:gap-y-3.5">
                 {NAV_LINKS.map((l) => (
                   <li key={l.id}>
                     <button
@@ -67,7 +67,7 @@ export default function Footer() {
             {/* services */}
             <div className="col-span-1 md:col-span-1 lg:col-span-3">
               <MicroLabel tone="paper">Services</MicroLabel>
-              <ul className="mt-6 space-y-3.5">
+              <ul className="mt-3 space-y-1.5 md:mt-6 md:space-y-3.5">
                 {SERVICE_LINKS.map((s) => (
                   <li key={s}>
                     <button
@@ -92,7 +92,7 @@ export default function Footer() {
             {/* disciplines */}
             <div className="col-span-1 md:col-span-1 lg:col-span-3">
               <MicroLabel tone="paper">Disciplines</MicroLabel>
-              <ul className="mt-6 space-y-2.5 text-[0.8125rem] leading-[1.6] text-paper/55">
+              <ul className="mt-3 space-y-1 text-[0.75rem] leading-[1.5] text-paper/55 md:mt-6 md:space-y-2.5 md:text-[0.8125rem] md:leading-[1.6]">
                 <li>Architecture studios</li>
                 <li>Civil &amp; structural engineering</li>
                 <li>Electrical · Mechanical · Energy</li>
@@ -105,7 +105,7 @@ export default function Footer() {
             {/* contact */}
             <div className="col-span-2 md:col-span-1 lg:col-span-3">
               <MicroLabel tone="paper">Contact</MicroLabel>
-              <address className="mt-6 space-y-5 not-italic">
+              <address className="mt-3 space-y-3 not-italic md:mt-6 md:space-y-5">
                 <div>
                   <p className="label-sm text-muteink">Email</p>
                   <a
@@ -138,7 +138,7 @@ export default function Footer() {
           </div>
 
           {/* bottom bar */}
-          <div className="mt-20 border-t border-ruleink pt-8">
+          <div className="mt-10 border-t border-ruleink pt-4 md:mt-20 md:pt-8">
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <p className="label-sm text-muteink">
                 © {year} Vorasites — Digital for architecture &amp; engineering
