@@ -24,3 +24,21 @@ dist-ssr
 *.sw?
 .vite-source-tags.js
 .vercel
+
+# Local environment files - never commit secrets
+.dev.vars*
+.env*
+!.env.example
+!.env.*.example
+
+# Cloudflare local secrets
+.dev.vars*
+
+# Cloudflare dev tool state
+.wrangler/
+
+# Claude project settings (local tooling)
+.claude/
+
+# Skill lockfile (local)
+skills-lock.json
