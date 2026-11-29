@@ -1,11 +1,23 @@
+import { lazy, Suspense, useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { BtnGhost, BtnPrimary, EASE, MicroLabel, scrollToId } from "./ui";
 import { ShaderBackground } from "./ui/willzoshader";
-import Tesseract from "./ui/tesseract";
 import { MagneticButton } from "./ui/MagneticButton";
+
+const Tesseract = lazy(() => import("./ui/tesseract"));
 
 export default function Hero() {
   const reduce = useReducedMotion();
+  const [show3D, setShow3D] = useState(
+    () => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches
+  );
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const handler = (e: MediaQueryListEvent) => setShow3D(e.matches);
+    mq.addEventListener("change", handler);
+    return () => mq.removeEventListener("change", handler);
+  }, []);
 
   const rise = (delay: number) => ({
     initial: reduce ? undefined : { opacity: 0, y: 18 },
@@ -84,7 +96,11 @@ export default function Hero() {
           </div>
           <div className="lg:col-span-5 lg:col-start-8 lg:self-center hidden lg:block">
             <div className="h-[380px] w-full rounded-2xl overflow-hidden border border-rule/50 shadow-sm">
-              <Tesseract />
+              {show3D ? (
+                <Suspense fallback={<div className="w-full h-full bg-paper" />}>
+                  <Tesseract />
+                </Suspense>
+              ) : null}
             </div>
           </div>
         </div>
