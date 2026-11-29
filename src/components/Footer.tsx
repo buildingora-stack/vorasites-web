@@ -39,7 +39,7 @@ export default function Footer() {
                   <li key={l.id}>
                     <button
                       onClick={() => scrollToId(l.id)}
-                      className="text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2"
+                      className="text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2 py-3"
                     >
                       {l.label}
                     </button>
@@ -48,7 +48,7 @@ export default function Footer() {
                 <li>
                   <button
                     onClick={() => scrollToId("packages")}
-                    className="text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2"
+                    className="text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2 py-3"
                   >
                     Packages
                   </button>
@@ -56,7 +56,7 @@ export default function Footer() {
                 <li>
                   <button
                     onClick={() => scrollToId("signature")}
-                    className="text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2"
+                    className="text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2 py-3"
                   >
                     Signature
                   </button>
@@ -72,7 +72,7 @@ export default function Footer() {
                   <li key={s}>
                     <button
                       onClick={() => scrollToId("services")}
-                      className="text-left text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2"
+                      className="text-left text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2 py-3"
                     >
                       {s}
                     </button>
@@ -81,7 +81,7 @@ export default function Footer() {
                 <li>
                   <button
                     onClick={() => scrollToId("enquiry")}
-                    className="text-left text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2"
+                    className="text-left text-[0.9rem] font-medium text-paper/70 transition-colors duration-300 hover:text-accent2 py-3"
                   >
                     Start a Project
                   </button>
@@ -94,11 +94,11 @@ export default function Footer() {
               <MicroLabel tone="paper">Disciplines</MicroLabel>
               <ul className="mt-3 space-y-1 text-[0.75rem] leading-[1.5] text-paper/55 md:mt-6 md:space-y-2.5 md:text-[0.8125rem] md:leading-[1.6]">
                 <li>Architecture studios</li>
-                <li>Civil &amp; structural engineering</li>
+                <li>Civil & structural engineering</li>
                 <li>Electrical · Mechanical · Energy</li>
-                <li>Geotechnical &amp; surveying</li>
-                <li>Hydraulic &amp; industrial</li>
-                <li>BIM &amp; technical consulting</li>
+                <li>Geotechnical & surveying</li>
+                <li>Hydraulic & industrial</li>
+                <li>BIM & technical consulting</li>
               </ul>
             </div>
 
@@ -110,7 +110,7 @@ export default function Footer() {
                   <p className="label-sm text-muteink">Email</p>
                   <a
                     href={`mailto:${CONTACT_EMAIL}`}
-                    className="mt-2 block break-all text-[0.95rem] font-semibold text-paper underline decoration-ruleink underline-offset-4 transition-colors duration-300 hover:text-accent2 hover:decoration-accent2"
+                    className="mt-2 block break-all text-[0.95rem] font-semibold text-paper underline decoration-ruleink underline-offset-4 transition-colors duration-300 hover:text-accent2"
                   >
                     {CONTACT_EMAIL}
                   </a>
@@ -141,14 +141,14 @@ export default function Footer() {
           <div className="mt-10 border-t border-ruleink pt-4 md:mt-20 md:pt-8">
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <p className="label-sm text-muteink">
-                © {year} Vorasites — Digital for architecture &amp; engineering
+                © {year} Vorasites — Digital for architecture & engineering
               </p>
               <ul className="flex flex-wrap items-center gap-x-7 gap-y-3">
                 {LEGAL.map((l) => (
                   <li key={l.label}>
                     <a
                       href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(l.subject)}`}
-                      className="label-sm text-muteink transition-colors duration-300 hover:text-accent2"
+                      className="label-sm text-muteink transition-colors duration-300 hover:text-accent2 py-2"
                     >
                       {l.label}
                     </a>
@@ -157,7 +157,7 @@ export default function Footer() {
                 <li>
                   <button
                     onClick={() => scrollToId("hero")}
-                    className="label-sm flex items-center gap-2 text-muteink transition-colors duration-300 hover:text-accent2"
+                    className="label-sm flex items-center gap-2 text-muteink transition-colors duration-300 hover:text-accent2 py-2"
                   >
                     Back to top
                     <span aria-hidden="true">↑</span>
